@@ -5,9 +5,75 @@ See https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md for 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to dlogan@broadinstitute.org
 
 # Table of Contents
+1. [Tips, tricks, and updates to the Cell Painting protocol](#Tip)
+   * [Experimental design considerations](#Ex)
+     * [Cell type](#Type)
+     * [Plate layout and selection of replicates and controls](#Plate)
+     * [Perturbations and/or timepoints](#Pert)
+     * [Image analysis workflow for morphological feature extraction](#Morph)
+2. [Materials](#Mat)
+  * [Reagants](#Reg)
+    * [Cell culture](#Cell)
+    * [Fixation and staining](#Stain)
+  * [Reagant Setup](#Set)
+  * [Equipment Setup](#Equi)
+    * [Microscope selection](#Micro)
+    * [Automated image acquisition settings](#Auto)
+    * [Image processing software](#Proc)
+    * [Computing system](#Comp)
+    * [Image data exploration software](#Img)
+3. [Image data exploration software](#Pro)
+  * [Cell Culture](#Cult)
+  * [Staining and Fixation](#Fix)
+  * [Automated image acquisition](#Aut)
+  * [Morphological image feature extraction from microscopy data](#Feat)
+  * [Normalize morphological features across plates](#Norm)
+  * [Create per-well profiles](#Cre)
+  * [Data analysis](#Dat)
 
-# Tips, tricks, and updates to the Cell Painting protocol
-## Experimental design considerations
+
+# <a name="Tip">Tips, tricks, and updates to the Cell Painting protocol</a>
+## <a name="Ex">Experimental design considerations</a>
+### <a name="Type">Cell type</a>
+### <a name="Plate">Plate layout and selection of replicates and controls</a>
+### <a name="Pert">Perturbations and/or timepoints</a>
+### <a name="Morph">Image analysis workflow for morphological feature extraction</a>
+
+# <a name="Mat">Materials</a>
+## <a name="Reg">Reagants
+### <a name="Cell">Cell Culture</a>
+### <a name="Stain">Fixation and staining</a>
+## <a name="Set">Reagant Setup</a>
+### <>Cell culture</a>
+### <>MitoTracker Deep Red stock</a>
+### <>Wheat Germ Agglutinin (WGA)/Alexa Fluor 555 conjugate stock</a>
+### <>Concanavalin A/Alexa Fluor 488 conjugate stock</a>
+### <>Phalloidin/Alexa Fluor 568 conjugate stock</a>
+### <>SYTO 14 green fluorescent nucleic acid stain stock</a>
+### <>Hoechst 33342 stock</a>
+### <>HBSS (1X)</a>
+### <>BSA solution in HBSS</a>
+### <>Triton X-100 solution in HBSS</a>
+### <>Live cell MitoTracker staining solution</a>
+### <>Phalloidin, Concanavalin A, Hoechst, WGA, and SYTO 14 staining solution</a>
+### <>Compound library</a>
+## <a name="Equi">Equipment Setup</a>
+### <a name="Micro">Microscope selection</a>
+### <a name="Auto">Automated image acquisition settings</a>
+### <a name="Proc">Image processing software</a>
+### <a name="Comp">Computing system</a>
+### <a name="Img">Image data exploration software</a>
+
+# <a name="Pro">Procedure</a>
+## <a name="Cult">Cell Culture</a>
+## <a name="Fix">Staining and Fixation</a>
+## <a name="Aut">Automated image acquisition</a>
+## <a name="Feat">Morphological image feature extraction from microscopy data</a>
+## <a name="Norm">Normalize morphological features across plates</a>
+## <a name="Cre">Create per-well profiles</a>
+## <a name="Dat">Data analysis</a>
+
+
 
 ## Image acquisition
 ## Microscope filter issues
