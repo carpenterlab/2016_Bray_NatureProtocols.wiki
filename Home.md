@@ -6,7 +6,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 
 # Table of Contents
 
-
+# Tips, tricks, and updates to the Cell Painting protocol
 ## Experimental design considerations
 
 ## Image acquisition
