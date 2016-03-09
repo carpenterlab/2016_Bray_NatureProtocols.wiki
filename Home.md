@@ -12,10 +12,10 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
      * [Perturbations and/or timepoints](#Pert)
      * [Image analysis workflow for morphological feature extraction](#Morph)
 2. [Materials](#Mat)
-  * [Reagants](#Reg)
+  * [Reagents](#Reg)
     * [Cell culture](#Cell)
     * [Fixation and staining](#Stain)
-  * [Reagant Setup](#Set)
+  * [Reagent Setup](#Set)
   * [Equipment Setup](#Equi)
     * [Microscope selection](#Micro)
     * [Automated image acquisition settings](#Auto)
@@ -40,10 +40,10 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 ### <a name="Morph">Image analysis workflow for morphological feature extraction</a>
 
 # <a name="Mat">Materials</a>
-## <a name="Reg">Reagants
+## <a name="Reg">Reagents
 ### <a name="Cell">Cell Culture</a>
 ### <a name="Stain">Fixation and staining</a>
-## <a name="Set">Reagant Setup</a>
+## <a name="Set">Reagent Setup</a>
 ### <>Cell culture</a>
 ### <>MitoTracker Deep Red stock</a>
 ### <>Wheat Germ Agglutinin (WGA)/Alexa Fluor 555 conjugate stock</a>
