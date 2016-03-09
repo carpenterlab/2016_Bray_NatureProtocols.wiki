@@ -42,10 +42,9 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 ### <a name="Morph">Image analysis workflow for morphological feature extraction</a>
 
 # <a name="Mat">Materials</a>
-## <a name="Reg">Reagents
+## <a name="Reg">Reagents and Reagent Setup
 ### <a name="Cell">Cell Culture</a>
 ### <a name="Stain">Fixation and staining</a>
-## <a name="Set">Reagent Setup</a>
 ## <a name="Equi">Equipment Setup</a>
 ### <a name="Micro">Microscope selection</a>
 ### <a name="Auto">Automated image acquisition settings</a>
