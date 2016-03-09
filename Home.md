@@ -1,4 +1,6 @@
-Welcome to the Cell Painting wiki!
+Welcome to the Cell Painting wiki! This page is intended for the scientific community to add their tips and tricks about running the assay. 
+
+It is intended to be read alongside the Nature Protocols paper (submitted) and contain material that supplements that. Please be careful not to add content that is redundant relative to that paper.
 
 See https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md for the supplementary website of the paper.
 
