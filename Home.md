@@ -12,6 +12,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
      * [Cell type](#Type)
      * [Plate layout and selection of replicates and controls](#Plate)
      * [Perturbations and/or timepoints](#Pert)
+     * [Alternate stains](#Stains)
      * [Image analysis workflow for morphological feature extraction](#Morph)
 2. [Materials](#Mat)
   * [Reagents](#Reg)
@@ -39,6 +40,14 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 ### <a name="Type">Cell type</a>
 ### <a name="Plate">Plate layout and selection of replicates and controls</a>
 ### <a name="Pert">Perturbations and/or timepoints</a>
+### <a name="Stains">Alternate stains</a>
+The dyes chosen for Cell Painting were carefully selected to be inexpensive and compatible with each other in terms of wash steps and fluorescence response. All the stains that we ended up using worked beautifully in other wavelengths too, so if you are adapting the staining procedure switching the fluorophore should be pretty safe. Here are some notes on dyes we ended up avoiding in our creation of the original Cell Painting assay: 
+* Celltrace - bound to too many structures in the cell
+* Lysotracker - staining was not compatible with the fixation step in our protocol. 
+* For the Syto stains, of the 6 or 7 options, we chose the one with the highest affinity for RNA, for the best visualization of nucleoli.
+
+This Excel file contains our notes during the development of the assay that might be helpful if you are trying to adapt it: [Stains.xlsx](https://github.com/carpenterlab/2016_bray_natprot/files/603863/Stains.xlsx)
+
 ### <a name="Morph">Image analysis workflow for morphological feature extraction</a>
 
 # <a name="Mat">Materials</a>
