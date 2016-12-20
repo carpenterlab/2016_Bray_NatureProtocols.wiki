@@ -68,8 +68,8 @@ This Excel file contains our notes during the development of the assay that migh
 We suspect that after fixation, plates can be stored for a period prior to imaging (in HBSS at 4degC, wrapped in foil to protect from light, and be careful about bugs growing, especially if the plates are at room temp for a significant period during imaging). But we are not certain whether there is any information loss by waiting prior to imaging. Collaborators report images looking good after plates were stored for a month, but did not quantitatively test whether or not they're as good as when freshly made. We welcome input on this issue, whether qualitative experience or quantitative testing.
 
 
-The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) specifies that staining with WGA should be done after fixation. This is change from our previous version of the protocol: in [Gustafsdottir 2013](journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999), staining with WGA was done before fixation. 
-This change was a result of our experiments, where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly. 
+The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) specifies that staining with WGA should be done after fixation. This is a change from our previous version of the protocol: in [Gustafsdottir 2013](journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999), staining with WGA was done before fixation. 
+This change was a result of our experiments, where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly (40-fold, from 60 µg/mL to 1.5 μg/ml).
 
 
 ## <a name="Aut">Automated image acquisition</a>
@@ -81,6 +81,5 @@ In one experiment, we saw **illumination gradient effects** occur in the w3 (SYT
 ## <a name="Norm">Normalize morphological features across plates</a>
 ## <a name="Cre">Create per-well profiles</a>
 ## <a name="Dat">Data analysis</a>
-
 
 
