@@ -40,6 +40,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 ### <a name="Type">Cell type</a>
 ### <a name="Plate">Plate layout and selection of replicates and controls</a>
 ### <a name="Pert">Perturbations and/or timepoints</a>
+The Carpenter lab tested 24 vs 48 hours incubation with compound in a very informal experiment years ago; evaluation was challenging due to the lack of ground truth for the compounds tested. We saw more compounds distinguishable from neg controls at the longer timepoint. I don't believe we ever tested even longer timepoints; our anxiety has been that at very long timepoints one would begin to see major nonspecific toxicity that would begin to make distinct compounds look similar, but we have no experimental evidence of this. I think it is worth testing longer timepoints.
 ### <a name="Stains">Alternate stains</a>
 The dyes chosen for Cell Painting were carefully selected to be inexpensive and compatible with each other in terms of wash steps and fluorescence response. All the stains that we ended up using worked beautifully in other wavelengths too, so if you are adapting the staining procedure switching the fluorophore should be pretty safe. Here are some notes on dyes we ended up avoiding in our creation of the original Cell Painting assay: 
 * Celltrace - bound to too many structures in the cell
@@ -48,6 +49,7 @@ The dyes chosen for Cell Painting were carefully selected to be inexpensive and 
 
 This Excel file contains our notes during the development of the assay that might be helpful if you are trying to adapt it: [Stains.xlsx](https://github.com/carpenterlab/2016_bray_natprot/files/603863/Stains.xlsx)
 
+Someone asked whether there is a reason we use the more expensive ConA-alexa fluor reagent instead of the similar-spectra ConA-fluorescein. The Carpenter lab does not know the answer, but it could be that fluorescein must be used in higher concentration. The company might be able to confirm whether this guess is true.
 
 ### <a name="Morph">Image analysis workflow for morphological feature extraction</a>
 
