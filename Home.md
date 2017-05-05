@@ -85,9 +85,9 @@ In one experiment, we saw **illumination gradient effects** occur in the w3 (SYT
 ## <a name="Dat">Data analysis</a>
 
 # <a name="PublicData">Publicly available data sets</a>
-| Publication, Year | Cell type | Treatment | Data location |
-| ------------- | ------------- | ------------- | ------------- |
-| [Nature Protocols](http://www.nature.com/nprot/journal/v11/n9/abs/nprot.2016.105.html) 2016  | U2OS | 315 RNAi | https://www.broadinstitute.org/bbbc/BBBC025/ |
-| [eLife](https://elifesciences.org/content/6/e24060) 2017  | U2OS | 323 cDNA | http://dx.doi.org/10.17867/10000105 | 
-| [PLoS ONE](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) 2013 | U2OS | 1,600 cmpd |  https://data.broadinstitute.org/bbbc/BBBC022/ |
-| [PNAS](http://www.pnas.org/content/111/30/10911) 2014, [GigaScience](https://github.com/gigascience/paper-bray2017) 2017 | U2OS | 30,000 cmpd | http://www.cellimagelibrary.org/pages/project_20269 (download script at https://github.com/gigascience/paper-bray2017) or https://idr.openmicroscopy.org/ (search under "wawer") |
+| Publication, Year | Cell type | Treatment | Data location | Protocol followed
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| [Singh et al. PLOS ONE 2016](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0131370) | U2OS | 315 RNAi | https://www.broadinstitute.org/bbbc/BBBC025/ | [Gustafsdottir et al. PLOS ONE 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) |
+| [Rohban et al. eLife 2017](https://elifesciences.org/content/6/e24060) | U2OS | 323 cDNA | http://dx.doi.org/10.17867/10000105 |  [Gustafsdottir et al. PLOS ONE 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) |
+| [Gustafsdottir et al. PLOS ONE 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) | U2OS | 1,600 cmpd (a subset of the compounds in Wawer, but different actual experiments)|  https://data.broadinstitute.org/bbbc/BBBC022/ | [Gustafsdottir et al. PLOS ONE 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) |
+| [Wawer et al. PNAS 2014](http://www.pnas.org/content/111/30/10911) and [Bray et al. GigaScience 2017](https://github.com/gigascience/paper-bray2017) | U2OS | 30,000 cmpd | http://www.cellimagelibrary.org/pages/project_20269 (download script at https://github.com/gigascience/paper-bray2017) or https://idr.openmicroscopy.org/ (search under "wawer") | [Gustafsdottir et al. PLOS ONE 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) |
