@@ -33,7 +33,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Normalize morphological features across plates](#Norm)
   * [Create per-well profiles](#Cre)
   * [Data analysis](#Dat)
-4. [Publicly available data sets](#PublicData)
+4. [Publications using Cell Painting](#PublicData)
 
 # <a name="Tip">Tips, tricks, and updates to the Cell Painting protocol</a>
 ## <a name="Ex">Experimental design considerations</a>
