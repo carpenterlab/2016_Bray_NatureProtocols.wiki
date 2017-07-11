@@ -33,7 +33,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Normalize morphological features across plates](#Norm)
   * [Create per-well profiles](#Cre)
   * [Data analysis](#Dat)
-4. [Publications using Cell Painting](#PublicData)
+4. [Publications using Cell Painting](#Publications)
 
 # <a name="Tip">Tips, tricks, and updates to the Cell Painting protocol</a>
 ## <a name="Ex">Experimental design considerations</a>
@@ -88,7 +88,7 @@ Be consistent in the order images are acquired; it's possible that some channels
 ## <a name="Cre">Create per-well profiles</a>
 ## <a name="Dat">Data analysis</a>
 
-# <a name="PublicData">Publications using Cell Painting</a>
+# <a name="Publications">Publications using Cell Painting</a>
 | Publication, Year | Cell type | Treatment | Carpenter lab project name | Protocol followed | Data location |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Rohban et al. eLife 2017](https://elifesciences.org/content/6/e24060) | U2OS | 323 cDNA | TA ORF | [Gustafsdottir et al. PLOS ONE 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999) | http://dx.doi.org/10.17867/10000105 |
