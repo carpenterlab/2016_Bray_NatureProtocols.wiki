@@ -51,6 +51,8 @@ This Excel file contains our notes during the development of the assay that migh
 
 Someone asked whether there is a reason we use the more expensive ConA-alexa fluor reagent instead of the similar-spectra ConA-fluorescein. The Carpenter lab does not know the answer, but it could be that fluorescein must be used in higher concentration. The company might be able to confirm whether this guess is true.
 
+If you consider swapping out one of the regular Cell Painting stains, this [fluorophore spectrum viewer](https://www.thermofisher.com/us/en/home/life-science/cell-analysis/labeling-chemistry/fluorescence-spectraviewer.html) could be helpful, from Thermo.
+
 ### <a name="Morph">Image analysis workflow for morphological feature extraction</a>
 
 # <a name="Mat">Materials</a>
