@@ -59,6 +59,7 @@ If you consider swapping out one of the regular Cell Painting stains, this [fluo
 ## <a name="Reg">Reagents and Reagent Setup
 ### <a name="Cell">Cell Culture</a>
 At Broad, Xiaodong Lu suggested the following seeding densities based on his visual examination under a microscope. 
+
 |      | 6h    | 24h   | 48h   |
 |------|-------|-------|-------|
 | A549 | 2,900 | 1,900 | 900   |
