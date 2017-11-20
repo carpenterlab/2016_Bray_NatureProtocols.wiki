@@ -58,6 +58,13 @@ If you consider swapping out one of the regular Cell Painting stains, this [fluo
 # <a name="Mat">Materials</a>
 ## <a name="Reg">Reagents and Reagent Setup
 ### <a name="Cell">Cell Culture</a>
+At Broad, Xiaodong Lu suggested the following seeding densities based on his visual examination under a microscope. 
+|      | 6h    | 24h   | 48h   |
+|------|-------|-------|-------|
+| A549 | 2,900 | 1,900 | 900   |
+| MCF7 | 1,900 | 1,200 | 600   |
+| U2OS | 2,900 | 1,900 | 1,000 |
+
 ### <a name="Stain">Fixation and staining</a>
 ## <a name="Equi">Equipment Setup</a>
 ### <a name="Micro">Microscope selection</a>
