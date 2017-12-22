@@ -68,6 +68,8 @@ At Broad, Xiaodong Lu suggested the following seeding densities based on his vis
 
 ### <a name="Stain">Fixation and staining</a>
 ## <a name="Equi">Equipment Setup</a>
+Per Kate Hartland at the Broad: "The key automated components are the pin tool (for transferring the test compounds into assay plates - we use a CyBio pin tool), the liquid dispenser for dispensing stains and PFA (we use a Thermo combi, but a Biomek would work too), and a plate washer (rather ancient Biotek but it does the job) for removing liquid and washing the cells (a Biomek may work but is probably a lot slower). We have only run Cell Painting in walk-up mode (myself as robotic arm). This is because I can be faster than a robot, if less precise in terms of timing. We used an ImageXpress for the early Cell Painting efforts (this is what Sigrun worked with) before upgrading to the PE Phenix. The files are huge though and can create issues around storage and transfer. We have fully automated robotics systems which can do all of the functions and move plates around at exactly specified time points. However, this process requires that plates be spaced enough apart at the inception of the process that everything can get done in the correct time frame without one plate waiting on another. And robots are slower than people. So overall the throughput declines significantly."
+
 ### <a name="Micro">Microscope selection</a>
 ### <a name="Auto">Automated image acquisition settings</a>
 ### <a name="Proc">Image processing software</a>
