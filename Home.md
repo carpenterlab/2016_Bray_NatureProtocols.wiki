@@ -6,7 +6,8 @@ See https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md for 
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
-# Table of Contents
+# Table of Contents 
+**Note**: any content added will _not_ auto-update in the TOC. Please be sure to update the TOC if you make any changes to the headers, or add new ones.
 1. [Tips, tricks, and updates to the Cell Painting protocol](#Tip)
    * [Experimental design considerations](#Ex)
      * [Cell type](#Type)
