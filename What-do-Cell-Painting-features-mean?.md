@@ -5,7 +5,8 @@ Cellular morphology is quantified by extracting features from images of cells us
 Unlike in the 2-color example above, in the Cell Painting assay, there are 5 imaged channels (that is, 5 colors in “Original image”):
 
 <img src="https://raw.githubusercontent.com/wiki/carpenterlab/2016_bray_natprot/attachments/cellpainting-images.jpg" width="600">
-_The Cell Painting assay in U2OS and A549 cells. The columns display the five channels imaged in the Cell Painting assay protocol (left to right) as imaged using the ImageXpress XLS microscope: Hoechst 33342 (DNA), concanavalin A (endoplasmic reticulum), SYTO 14 (nucleoli and cytoplasmic RNA), phalloidin (actin) and WGA (Golgi and plasma membrane), and MitoTracker Deep Red (mitochondria). Scale bars, 20 µm. From http://dx.doi.org/10.1038/nprot.2016.105_
+The Cell Painting assay in U2OS and A549 cells. The columns display the five channels imaged in the Cell Painting assay protocol (left to right) as imaged using the ImageXpress XLS microscope: Hoechst 33342 (DNA), concanavalin A (endoplasmic reticulum), SYTO 14 (nucleoli and cytoplasmic RNA), phalloidin (actin) and WGA (Golgi and plasma membrane), and MitoTracker Deep Red (mitochondria). Scale bars, 20 µm. From [Bray et al. 2016](http://dx.doi.org/10.1038/nprot.2016.105)
+
 
 
 Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGroup_]\_[_Feature_]\_[_Channel_]\_[_Parameters_]. Not all features have Channel information e.g.  shape features, which relate only to the outlines of the cellular compartments. Few features have Parameters, described in below. 
@@ -13,7 +14,7 @@ Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGrou
 
 ##Channel:
 - There are 5 image channels - DNA, RNA, ER, Mito (for mitochondria), AGP (for actin, golgi, plasma membrane)
-- Image channels are described here https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223290/table/T1/
+- Image channels are described [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223290/table/T1/)
 
 ##Compartment: 
 - There are 3 compartments identified using CellProfiler - Cells, Cytoplasm, Nuclei
