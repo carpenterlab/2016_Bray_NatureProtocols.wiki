@@ -16,6 +16,7 @@ Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGrou
 ## Channel:
 - There are 5 image channels - DNA, RNA, ER, Mito (for mitochondria), AGP (for actin, golgi, plasma membrane)
 - Image channels are described [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223290/table/T1/)
+- The list of Cell Painting 1783 features is [here](https://raw.githubusercontent.com/wiki/carpenterlab/2016_bray_natprot/attachments/feature_names.txt). Here's how the features are distributed across channels. DNA has fewer features because some features are calculated only in the Nuclei compartment. 
 
 |Channel   |   n|
 |:---------|---:|
@@ -25,12 +26,14 @@ Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGrou
 |Mito      | 387|
 |RNA       | 387|
 
+Note: Because certain feature groups (Correlation) combine pairs of channels, the sum of n in the table above is greater than 1783.
 
 ## Compartment: 
 - There are 3 compartments identified using CellProfiler - Cells, Cytoplasm, Nuclei
 - Nuclei are identified using the DNA channel (see example above)
 - Cells are identified using the RNA channel (see example above)
 - Cytoplasm is defined as the compartment obtained by removing the Nuclei from the Cells compartment
+- Here's how the features are distributed across compartments.
 
 |Compartment |   n|
 |:-----------|---:|
@@ -53,6 +56,8 @@ Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGrou
    - [MeasureObjectSizeShape](http://cellprofiler.org/manuals/current/MeasureObjectSizeShape.html)  (`Location_Center_{X|Y}`)
    - [MeasureObjectIntensity](http://cellprofiler.org/manuals/current/MeasureObjectIntensity.html)  (`Location_Center{Mass|Max}Intensity`)
    - [IdentifyPrimaryObjects](http://cellprofiler.org/manuals/current/IdentifyPrimaryObjects.html) or [IdentifySecondaryObjects](http://cellprofiler.org/manuals/current/IdentifySecondaryObjects.html)  (`Location_{X|Y}`)
+- Here's how the features are distributed across feature groups
+
 
 |FeatureGroup       |   n|
 |:------------------|---:|
