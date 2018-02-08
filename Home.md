@@ -39,6 +39,8 @@ Table of Contents
       * [<a name="user-content-Dat">Data analysis</a>](#data-analysis)
    * [<a name="user-content-Publications">Cell Painting datasets and publications</a>](#cell-painting-datasets-and-publications)
 
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
+
 # <a name="Tip">Tips, tricks, and updates to the Cell Painting protocol</a>
 ## <a name="Ex">Experimental design considerations</a>
 ### <a name="Type">Cell type</a>
