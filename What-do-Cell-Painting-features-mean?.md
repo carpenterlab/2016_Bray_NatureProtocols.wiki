@@ -17,11 +17,26 @@ Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGrou
 - There are 5 image channels - DNA, RNA, ER, Mito (for mitochondria), AGP (for actin, golgi, plasma membrane)
 - Image channels are described [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223290/table/T1/)
 
+|Channel   |   n|
+|:---------|---:|
+|DNA       | 355|
+|AGP       | 387|
+|ER        | 387|
+|Mito      | 387|
+|RNA       | 387|
+
+
 ## Compartment: 
 - There are 3 compartments identified using CellProfiler - Cells, Cytoplasm, Nuclei
 - Nuclei are identified using the DNA channel (see example above)
 - Cells are identified using the RNA channel (see example above)
 - Cytoplasm is defined as the compartment obtained by removing the Nuclei from the Cells compartment
+
+|Compartment |   n|
+|:-----------|---:|
+|Cells       | 596|
+|Cytoplasm   | 582|
+|Nuclei      | 605|
 
 
 ## FeatureGroup:
@@ -39,9 +54,30 @@ Cell Painting feature names take the general form [_Compartment_]\_[_FeatureGrou
    - [MeasureObjectIntensity](http://cellprofiler.org/manuals/current/MeasureObjectIntensity.html)  (`Location_Center{Mass|Max}Intensity`)
    - [IdentifyPrimaryObjects](http://cellprofiler.org/manuals/current/IdentifyPrimaryObjects.html) or [IdentifySecondaryObjects](http://cellprofiler.org/manuals/current/IdentifySecondaryObjects.html)  (`Location_{X|Y}`)
 
+|FeatureGroup       |   n|
+|:------------------|---:|
+|AreaShape          | 144|
+|Correlation        | 300|
+|Granularity        | 208|
+|Intensity          | 225|
+|Location           |  66|
+|Neighbors          |  21|
+|RadialDistribution | 180|
+|Texture            | 630|
 
 ## Parameters:
 Some features have associated parameters, e.g. 
 - `Nuclei_AreaShape_Zernike_<p>_<q>`: p and q are parameters of Zernike moments
 - `Cells_Texture_Variance_AGP_<scale>_<angle>`: scale and angle are parameters used to calculate the gray level co-occurrence matrix, which in turns is used to calculate Texture features
 - `Cytoplasm_RadialDistribution_MeanFrac_RNA_<i>of<n>`: radial distribution is calculated for each concentric ring. There are n rings in total, and i specifies the index of the ring 
+
+
+
+
+
+
+
+
+
+
+
