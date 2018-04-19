@@ -72,8 +72,11 @@ At Broad, Xiaodong Lu suggested the following seeding densities based on his vis
 | U2OS | 2,900 | 1,900 | 1,000 |
 
 ### Fixation and staining
+## Scheduling
+This is the overall schedule for a batch of plates, giving plate washer protocol names at the Broad Institute: 
+
 ## Equipment Setup
-Per Kate Hartland at the Broad: "The key automated components are the pin tool (for transferring the test compounds into assay plates - we use a CyBio pin tool), the liquid dispenser for dispensing stains and PFA (we use a Thermo combi, but a Biomek would work too), and a plate washer (rather ancient Biotek but it does the job) for removing liquid and washing the cells (a Biomek may work but is probably a lot slower). We have only run Cell Painting in walk-up mode (myself as robotic arm). This is because I can be faster than a robot, if less precise in terms of timing. We used an ImageXpress for the early Cell Painting efforts (this is what Sigrun worked with) before upgrading to the PE Phenix. The files are huge though and can create issues around storage and transfer. We have fully automated robotics systems which can do all of the functions and move plates around at exactly specified time points. However, this process requires that plates be spaced enough apart at the inception of the process that everything can get done in the correct time frame without one plate waiting on another. And robots are slower than people. So overall the throughput declines significantly."
+Per Kate Hartland at the Broad: "The key automated components are the pin tool (for transferring the test compounds into assay plates - we use a CyBio pin tool), the liquid dispenser for dispensing stains and PFA (we use a Thermo combi, but a Biomek would work too), and a plate washer (rather ancient Biotek but it does the job) for removing liquid and washing the cells (a Biomek may work but is probably a lot slower). We have only run Cell Painting in walk-up mode (myself as robotic arm). This is because I can be faster than a robot, if less precise in terms of timing. We used an ImageXpress for the early Cell Painting efforts (this is what Sigrun Gustafsdottir worked with) before upgrading to the PE Phenix. The files are huge though and can create issues around storage and transfer. We have fully automated robotics systems which can do all of the functions and move plates around at exactly specified time points. However, this process requires that plates be spaced enough apart at the inception of the process that everything can get done in the correct time frame without one plate waiting on another. And robots are slower than people. So overall the throughput declines significantly."
 
 ### Microscope selection
 ### Automated image acquisition settings
@@ -98,6 +101,8 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
 1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
 
+### Files useful for preparing stock solutions
+These files are used at the Broad for preparing the stock solutions and calculating amounts to order for a given number of plates.
 
 ## Automated image acquisition
 ### Microscope filter issues
