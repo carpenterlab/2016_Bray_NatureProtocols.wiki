@@ -1,4 +1,4 @@
-Welcome to the Cell Painting wiki! This page is intended for the scientific community to add their tips and tricks about running the assay. 
+Welcome to the Cell Painting wiki! This page is intended for the scientific community to add their tips and tricks about running the assay.
 
 It is intended to be read alongside the paper ([final Nature Protocols version](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html); [BioRxiv pre-print version](http://biorxiv.org/content/early/2016/04/25/049817)) and to provide material that supplements that. Please be careful not to add content that is redundant relative to that paper.
 
@@ -49,9 +49,9 @@ The Carpenter lab tested 24 vs 48 hours incubation with compound in a very infor
 
 Our current list of recommended control compounds is available [here](files/cell-painting-controls.pdf "Cell Painting controls").
 ### Alternate stains
-The dyes chosen for Cell Painting were carefully selected to be inexpensive and compatible with each other in terms of wash steps and fluorescence response. All the stains that we ended up using worked beautifully in other wavelengths too, so if you are adapting the staining procedure switching the fluorophore should be pretty safe. Here are some notes on dyes we ended up avoiding in our creation of the original Cell Painting assay: 
+The dyes chosen for Cell Painting were carefully selected to be inexpensive and compatible with each other in terms of wash steps and fluorescence response. All the stains that we ended up using worked beautifully in other wavelengths too, so if you are adapting the staining procedure switching the fluorophore should be pretty safe. Here are some notes on dyes we ended up avoiding in our creation of the original Cell Painting assay:
 * Celltrace - bound to too many structures in the cell
-* Lysotracker - staining was not compatible with the fixation step in our protocol. 
+* Lysotracker - staining was not compatible with the fixation step in our protocol.
 * For the Syto stains, of the 6 or 7 options, we chose the one with the highest affinity for RNA, for the best visualization of nucleoli.
 
 This Excel file contains our notes during the development of the assay that might be helpful if you are trying to adapt it: [Stains.xlsx](https://github.com/carpenterlab/2016_bray_natprot/files/603863/Stains.xlsx)
@@ -65,7 +65,7 @@ If you consider swapping out one of the regular Cell Painting stains, this [fluo
 # Materials
 ## Reagents and Reagent Setup
 ### Cell Culture
-At Broad, Xiaodong Lu suggested the following seeding densities based on his visual examination under a microscope. 
+At Broad, Xiaodong Lu suggested the following seeding densities based on his visual examination under a microscope.
 
 |      | 6h    | 24h   | 48h   |
 |------|-------|-------|-------|
@@ -75,7 +75,7 @@ At Broad, Xiaodong Lu suggested the following seeding densities based on his vis
 
 ### Fixation and staining
 ## Scheduling
-This is the overall schedule for a batch of plates, giving plate washer protocol names at the Broad Institute: 
+This is the overall schedule for a batch of plates, giving plate washer protocol names at the Broad Institute: [Paint Schedule](files/Paint_Schedule_Revised_2.25.16.docx "Paint Schedule")
 
 ## Equipment Setup
 Per Kate Hartland at the Broad: "The key automated components are the pin tool (for transferring the test compounds into assay plates - we use a CyBio pin tool), the liquid dispenser for dispensing stains and PFA (we use a Thermo combi, but a Biomek would work too), and a plate washer (rather ancient Biotek but it does the job) for removing liquid and washing the cells (a Biomek may work but is probably a lot slower). We have only run Cell Painting in walk-up mode (myself as robotic arm). This is because I can be faster than a robot, if less precise in terms of timing. We used an ImageXpress for the early Cell Painting efforts (this is what Sigrun Gustafsdottir worked with) before upgrading to the PE Phenix. The files are huge though and can create issues around storage and transfer. We have fully automated robotics systems which can do all of the functions and move plates around at exactly specified time points. However, this process requires that plates be spaced enough apart at the inception of the process that everything can get done in the correct time frame without one plate waiting on another. And robots are slower than people. So overall the throughput declines significantly."
@@ -91,7 +91,7 @@ Per Kate Hartland at the Broad: "The key automated components are the pin tool (
 ## Staining and Fixation
 
 ### Fixation time
-According to Sigrun Gustafsdottir, the fixation needs to be at least 15 minutes, 20 minutes was even better, to avoid cells lifting off the plate and to avoid compromising the signal/background ratio. 
+According to Sigrun Gustafsdottir, the fixation needs to be at least 15 minutes, 20 minutes was even better, to avoid cells lifting off the plate and to avoid compromising the signal/background ratio.
 
 ### Storage time
 We suspect that after fixation, plates can be stored for a period prior to imaging (in HBSS at 4degC, wrapped in foil to protect from light, and be careful about bugs growing, especially if the plates are at room temp for a significant period during imaging). But we are not certain whether there is any information loss by waiting prior to imaging. Collaborators report images looking good after plates were stored for a month, but did not quantitatively test whether or not they're as good as when freshly made: we estimate a roughly 2-fold loss of intensity. We welcome input on this issue, whether qualitative experience or quantitative testing.
@@ -105,6 +105,8 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 
 ### Files useful for preparing stock solutions
 These files are used at the Broad for preparing the stock solutions and calculating amounts to order for a given number of plates.
+[Supply Prep Calculations](files/Supply_Prep_Calculations_3.16.16.xlsx "Supply Prep Calculations")
+[Stock Solution Prep](files/Stock_Solution_Prep_Revised_12.02.15.docx "Stock Solution Prep")
 
 ## Automated image acquisition
 ### Microscope filter issues
