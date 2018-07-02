@@ -48,6 +48,7 @@ Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 The Carpenter lab tested 24 vs 48 hours incubation with compound in a very informal experiment years ago; evaluation was challenging due to the lack of ground truth for the compounds tested. We saw more compounds distinguishable from neg controls at the longer timepoint. I don't believe we ever tested even longer timepoints; our anxiety has been that at very long timepoints one would begin to see major nonspecific toxicity that would begin to make distinct compounds look similar, but we have no experimental evidence of this. I think it is worth testing longer timepoints.
 
 Our current list of recommended control compounds is available [here](files/cell-painting-controls.pdf "Cell Painting controls").
+
 ### Alternate stains
 The dyes chosen for Cell Painting were carefully selected to be inexpensive and compatible with each other in terms of wash steps and fluorescence response. All the stains that we ended up using worked beautifully in other wavelengths too, so if you are adapting the staining procedure switching the fluorophore should be pretty safe. Here are some notes on dyes we ended up avoiding in our creation of the original Cell Painting assay:
 * Celltrace - bound to too many structures in the cell
@@ -58,7 +59,11 @@ This Excel file contains our notes during the development of the assay that migh
 
 Someone asked whether there is a reason we use the more expensive ConA-alexa fluor reagent instead of the similar-spectra ConA-fluorescein. The Carpenter lab does not know the answer, but it could be that fluorescein must be used in higher concentration. The company might be able to confirm whether this guess is true.
 
-If you consider swapping out one of the regular Cell Painting stains, this [fluorophore spectrum viewer](https://www.thermofisher.com/us/en/home/life-science/cell-analysis/labeling-chemistry/fluorescence-spectraviewer.html) could be helpful, from Thermo.
+If you consider swapping out one of the regular Cell Painting stains: 
+* This [fluorophore spectrum viewer](https://www.thermofisher.com/us/en/home/life-science/cell-analysis/labeling-chemistry/fluorescence-spectraviewer.html) could be helpful, from Thermo.
+* Keep in mind that when two stains share the same output channel on your imager, it doesn't help to remove just one of them! 
+* We ran some rather messy analyses to assess the "value" of each existing Cell Painting stain in order to help guide decisions on which stain to leave out. In the analysis from 2011-03-24, we counted the number of wells (samples) in a small-molecule experiment that were "active", i.e., distinguishable from negative control wells. This is a reasonable metric for "how information-rich are the profiles?" The answer was ~350 wells if we included all data from all channels of the Cell Painting assay; if we removed any of the channels of data (other than DNA; one would never want to eliminate DNA staining), the metric is negatively impacted. As you can see, removing the "phgolgi" channel (now called AGP for actin, golgi, plasma membrane) has the worst impact. By contrast, removing ER, SYTO (now called RNA), or Mito have less impact on the "power" of the extracted morphological profiles. These three channels are roughly equivalent in terms of their value.
+[insert image here]
 
 ### Image analysis workflow for morphological feature extraction
 
