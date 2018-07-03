@@ -55,18 +55,18 @@ The dyes chosen for Cell Painting were carefully selected to be inexpensive and 
 * Lysotracker - staining was not compatible with the fixation step in our protocol.
 * For the Syto stains, of the 6 or 7 options, we chose the one with the highest affinity for RNA, for the best visualization of nucleoli.
 
-This Excel file contains our notes during the development of the assay that might be helpful if you are trying to adapt it: [Stains.xlsx](https://github.com/carpenterlab/2016_bray_natprot/files/603863/Stains.xlsx)
+This Excel file contains our notes during the development of the assay that might be helpful if you are trying to adapt it: [Stains.xlsx](files/603863/Stains.xlsx)
 
 Someone asked whether there is a reason we use the more expensive ConA-alexa fluor reagent instead of the similar-spectra ConA-fluorescein. The Carpenter lab does not know the answer, but it could be that fluorescein must be used in higher concentration. The company might be able to confirm whether this guess is true.
 
-If you consider swapping out one of the regular Cell Painting stains: 
+If you consider swapping out one of the regular Cell Painting stains:
 * This [fluorophore spectrum viewer](https://www.thermofisher.com/us/en/home/life-science/cell-analysis/labeling-chemistry/fluorescence-spectraviewer.html) could be helpful, from Thermo.
-* Keep in mind that when two stains share the same output channel on your imager, it doesn't help to remove just one of them! 
-* We ran some rather messy analyses to assess the "value" of each existing Cell Painting stain in order to help guide decisions on which stain to leave out. 
+* Keep in mind that when two stains share the same output channel on your imager, it doesn't help to remove just one of them!
+* We ran some rather messy analyses to assess the "value" of each existing Cell Painting stain in order to help guide decisions on which stain to leave out.
 ** In an analysis from 2011-03-24, we counted the number of wells (samples) in a small-molecule experiment that were "active", i.e., distinguishable from negative control wells. This is a reasonable metric for "how information-rich are the profiles?" The answer was ~350 wells if we included all data from all channels of the Cell Painting assay; if we removed any of the channels of data (other than DNA; one would never want to eliminate DNA staining), the metric is negatively impacted. As you can see, removing the "phgolgi" channel (now called AGP for actin, golgi, plasma membrane) has the worst impact. By contrast, removing ER, SYTO (now called RNA), or Mito have less impact on the "power" of the extracted morphological profiles. These three channels are roughly equivalent in terms of their value.
-[insert blue image here]
+[[files/Subset_activity_nactive_wells.png|Alternate stains]]
 ** In an analysis from 2015-10-12, we came at this question from another direction: For each set of features coming from a channel, how well-correlated are the features' values across replicates of the same samples? Description from Shantanu Singh here: "For one of our Cell Painting experiments, I partitioned the data into two replicate groups (across 2260 pairs in total, 565 unique treatments) and computed the Pearson correlation between these two replicate groups in each of the 1474 features we analyzed. I categorized the features into the channel, compartment (Cell, Nucleus, or Cytoplasm), and very roughly into feature type (Shape, Texture, etc.). The plot shows the distribution of Pearson correlations for each features group. Please note that these features correspond to per-well medians, not single cell."
-[insert gray image here]
+[[files/feature_rep_cor_2015-10-12_4ae9e11a_corfeat.pdf|Feature correlation]]
 
 ### Image analysis workflow for morphological feature extraction
 
@@ -113,7 +113,7 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 
 ### Files useful for preparing stock solutions
 These files are used at the Broad for preparing the stock solutions and calculating amounts to order for a given number of plates.
-[Supply Prep Calculations](files/Supply_Prep_Calculations_3.16.16.xlsx "Supply Prep Calculations"), 
+[Supply Prep Calculations](files/Supply_Prep_Calculations_3.16.16.xlsx "Supply Prep Calculations"),
 [Stock Solution Prep](files/Stock_Solution_Prep_Revised_12.02.15.docx "Stock Solution Prep")
 
 ## Automated image acquisition
