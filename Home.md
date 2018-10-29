@@ -130,6 +130,9 @@ In one experiment, we saw **illumination gradient effects** occur in the w3 (SYT
 Be consistent in the order images are acquired; it's possible that some channels bleach a bit when imaging other channels. We advise imaging from red to blue, so that the emission of one fluorophore doesn't excite a fluorophore with overlapping emission/excitation wavelengths before the image for that channel is captured.
 
 ## Morphological image feature extraction from microscopy data
+
+See [[this page|What-do-Cell-Painting-features-mean?]] for an explanation of Cell Painting features, as derived from CellProfiler.
+
 ## Normalize morphological features across plates
 ## Create per-well profiles
 ## Data analysis
