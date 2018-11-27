@@ -102,11 +102,16 @@ Per Kate Hartland at the Broad: "The key automated components are the pin tool (
 ## Cell Culture
 ## Staining and Fixation
 
+### MitoTracker stain 
+In step 15, the cells are fixated using PFA. There is no additional wash step and the MitoTracker remains on the cells. The MitoTracker is washed out with the PFA after fixing.  
+
 ### Fixation time
 According to Sigrun Gustafsdottir, the fixation needs to be at least 15 minutes, 20 minutes was even better, to avoid cells lifting off the plate and to avoid compromising the signal/background ratio.
 
 ### Storage time
 We suspect that after fixation, plates can be stored for a period prior to imaging (in HBSS at 4degC, wrapped in foil to protect from light, and be careful about bugs growing, especially if the plates are at room temp for a significant period during imaging). But we are not certain whether there is any information loss by waiting prior to imaging. Collaborators report images looking good after plates were stored for a month, but did not quantitatively test whether or not they're as good as when freshly made: we estimate a roughly 2-fold loss of intensity. We welcome input on this issue, whether qualitative experience or quantitative testing.
+
+
 
 ### Changes in the official protocol
 The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version in three ways:
