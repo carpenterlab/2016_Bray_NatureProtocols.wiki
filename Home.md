@@ -44,6 +44,12 @@ Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 ## Experimental design considerations
 ### Cell type
 ### Plate layout and selection of replicates and controls
+How many replicates? Using the TA-ORF pilot genetic perturbation experiment (Rohban et al.) data, Shantanu Singh found that performance drops marginally if we reduce from n=5 to n=4, but drops much more as we drop to n=3. Details:
+* Percentage of hits is calculated as n.set.sig.pos / n.set.sig.tot.
+* For n = 5, 4, 3 replicates, the percentage of hits is 131/264, 129.5/264, 111/264 respectively.
+* The drop in percentage of hits going from n = 5 to n = 4 is 1 - 129.5/131 = ~1%, and from n = 5 to n = 3 is 1 - 111/131 = ~15%.
+* We therefore recommend 5 replicates for experiments where every sample is critical; 4 replicates for most large-scale experiments.
+
 ### Perturbations and/or timepoints
 The Carpenter lab tested 24 vs 48 hours incubation with compound in a very informal experiment years ago; evaluation was challenging due to the lack of ground truth for the compounds tested. We saw more compounds distinguishable from neg controls at the longer timepoint. I don't believe we ever tested even longer timepoints; our anxiety has been that at very long timepoints one would begin to see major nonspecific toxicity that would begin to make distinct compounds look similar, but we have no experimental evidence of this. I think it is worth testing longer timepoints.
 
