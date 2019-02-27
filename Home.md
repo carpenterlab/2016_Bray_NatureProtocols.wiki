@@ -119,8 +119,8 @@ We suspect that after fixation, plates can be stored for a period prior to imagi
 
 
 
-### Changes in the official protocol
-The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version in three ways:
+### Changes in the official protocol to create v2
+The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version (v1) in three ways:
 
 1. The Nature Protocols version specifies that staining with WGA should be done after fixation. In Gustafsdottir 2013, staining with WGA was done before fixation, during the live cell staining step, which was chosen because it resolved distorted WGA signals seen when permeabilization step was too long, as often necessary when processing a large number of plates). The Nature Protocols switch to using WGA post-fixation was a result of our experiments where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly (40-fold, from 60 µg/mL to 1.5 μg/ml).
 1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
