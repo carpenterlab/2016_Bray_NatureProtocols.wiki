@@ -148,7 +148,15 @@ See [[this page|What-do-Cell-Painting-features-mean?]] for an explanation of Cel
 ## Create per-well profiles
 ## Data analysis
 
-# Cell Painting datasets and publications
-
+# Cell Painting datasets and publications (please create a Github account add any that are missing!)
+## Datasets and associated publications
 This [spreadsheet](https://docs.google.com/spreadsheets/d/1iNzLmISGxXmDlmZk_Edw5Pp4WBp3pUsmcp8iR7NUFv4/edit#gid=1180021327
 ) lists publicly available Cell Painting datasets and related publications
+## Publications not associated with a public dataset
+### Bray Nat Protocols: Details the full protocol, with troubleshooting
+### Caicedo best practices: A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
+### Caicedo applications review: A review article describing successes and opportunities in image-based profiling 
+### Poulsen lab paper: https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)
+### Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of
+bioactivities in new chemical matter. In: Ziegler S, Waldmann H, eds. Systems che-
+mical biology. New York, NY: Humana Press; 2019:115–126.
