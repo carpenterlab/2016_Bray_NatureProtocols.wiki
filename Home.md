@@ -50,7 +50,7 @@ Table of Contents
     + [Poulsen lab paper: https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)](#poulsen-lab-paper--https---wwwsciencedirectcom-science-article-pii-s096808961930416x---a-nice-explainer-that-adds-to-the-bray-nature-protocols-article--and-also-uncovers-the-mechanism-of-action-of-a-drug--9-methylstreptimidone-as-a-protein-synthesis-inhibitor-)
     + [Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of](#pahl-a--sievers-s-the-cell-painting-assay-as-a-screening-tool-for-the-discovery-of)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a>, must be manually re-generated periodically using this link, does not auto-update</i></small>
 
 # Tips, tricks, and updates to the Cell Painting protocol
 ## Experimental design considerations
