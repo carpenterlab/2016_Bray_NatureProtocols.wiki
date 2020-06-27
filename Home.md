@@ -6,8 +6,6 @@ See https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md for 
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
-Table of Contents
-=================
 - [Tips, tricks, and updates to the Cell Painting protocol](#tips--tricks--and-updates-to-the-cell-painting-protocol)
   * [Experimental design considerations](#experimental-design-considerations)
     + [Cell type](#cell-type)
@@ -44,11 +42,6 @@ Table of Contents
 - [Cell Painting datasets and publications (please create a Github account add any that are missing!)](#cell-painting-datasets-and-publications--please-create-a-github-account-add-any-that-are-missing--)
   * [Datasets and associated publications](#datasets-and-associated-publications)
   * [Publications not associated with a public dataset](#publications-not-associated-with-a-public-dataset)
-    + [Bray Nat Protocols: Details the full protocol, with troubleshooting](#bray-nat-protocols--details-the-full-protocol--with-troubleshooting)
-    + [Caicedo best practices: A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage](#caicedo-best-practices--a-collaboration-between--20-labs--this-outlines-a-typical-workflow-for-data-analysis-and-discusses-choices-at-each-stage)
-    + [Caicedo applications review: A review article describing successes and opportunities in image-based profiling](#caicedo-applications-review--a-review-article-describing-successes-and-opportunities-in-image-based-profiling)
-    + [Poulsen lab paper: https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)](#poulsen-lab-paper--https---wwwsciencedirectcom-science-article-pii-s096808961930416x---a-nice-explainer-that-adds-to-the-bray-nature-protocols-article--and-also-uncovers-the-mechanism-of-action-of-a-drug--9-methylstreptimidone-as-a-protein-synthesis-inhibitor-)
-    + [Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of](#pahl-a--sievers-s-the-cell-painting-assay-as-a-screening-tool-for-the-discovery-of)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a>, must be manually re-generated periodically using this link, does not auto-update</i></small>
 
@@ -165,10 +158,8 @@ See [[this page|What-do-Cell-Painting-features-mean?]] for an explanation of Cel
 This [spreadsheet](https://docs.google.com/spreadsheets/d/1iNzLmISGxXmDlmZk_Edw5Pp4WBp3pUsmcp8iR7NUFv4/edit#gid=1180021327
 ) lists publicly available Cell Painting datasets and related publications
 ## Publications not associated with a public dataset
-### Bray Nat Protocols: Details the full protocol, with troubleshooting
-### Caicedo best practices: A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
-### Caicedo applications review: A review article describing successes and opportunities in image-based profiling 
-### Poulsen lab paper: https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)
-### Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of
-bioactivities in new chemical matter. In: Ziegler S, Waldmann H, eds. Systems che-
-mical biology. New York, NY: Humana Press; 2019:115–126.
+- *Bray Nat Protocols:* Details the full protocol, with troubleshooting
+- *Caicedo best practices:* A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
+- *Caicedo applications review:* A review article describing successes and opportunities in image-based profiling 
+- *Poulsen lab paper:* https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)
+- Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of bioactivities in new chemical matter. In: Ziegler S, Waldmann H, eds. Systems chemical biology. New York, NY: Humana Press; 2019:115–126.
