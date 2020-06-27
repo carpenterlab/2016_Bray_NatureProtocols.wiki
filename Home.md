@@ -2,7 +2,7 @@ Welcome to the Cell Painting wiki! This page is intended for the scientific comm
 
 It is intended to be read alongside the paper ([final Nature Protocols version](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html); [BioRxiv pre-print version](http://biorxiv.org/content/early/2016/04/25/049817)) and to provide material that supplements that. Please be careful not to add content that is redundant relative to that paper.
 
-See https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md for the supplementary website of the paper.
+See the [README](https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md) for the supplementary website of the paper.
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
