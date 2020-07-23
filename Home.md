@@ -107,6 +107,8 @@ Per Kate Hartland at the Broad: "The key automated components are the pin tool (
 ### Automated image acquisition settings
 ### Image processing software
 ### Computing system
+How much does it cost to store and process Cell Painting data? At the Broad in 2018, our AWS costs for storage were $11.2 /plate-month including overhead (so the actual AWS cost was around $6.50/plate-month). Cost of processing was $74/plate including overhead (actual AWS cost $44/plate). This means storing a 275-plate screen (5 replicates x 20,000 samples plus controls) for 1 year on S3 was $36,960 and compute $20,350 (for an experiment with 6 channels (including brightfield), no binning, 9 sites / well, 384 well). Storage is MUCH cheaper for glacier options, if you do not need to routinely access the data.
+
 ### Image data exploration software
 
 # Procedure
