@@ -12,7 +12,6 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
     + [Plate layout and selection of replicates and controls](#plate-layout-and-selection-of-replicates-and-controls)
     + [Perturbations and/or timepoints](#perturbations-and-or-timepoints)
     + [Alternate stains](#alternate-stains)
-    + [Image analysis workflow for morphological feature extraction](#image-analysis-workflow-for-morphological-feature-extraction)
 - [Materials](#materials)
   * [Reagents and Reagent Setup](#reagents-and-reagent-setup)
     + [Cell Culture](#cell-culture)
@@ -83,8 +82,6 @@ If you consider swapping out one of the regular Cell Painting stains:
   * In an analysis from 2015-10-12, we came at this question from another direction: For each set of features coming from a channel, how well-correlated are the features' values across replicates of the same samples? Description from Shantanu Singh here: "For one of our Cell Painting experiments, I partitioned the data into two replicate groups (across 2260 pairs in total, 565 unique treatments) and computed the Pearson correlation between these two replicate groups in each of the 1474 features we analyzed. I categorized the features into the channel, compartment (Cell, Nucleus, or Cytoplasm), and very roughly into feature type (Shape, Texture, etc.). The plot shows the distribution of Pearson correlations for each features group. Please note that these features correspond to per-well medians, not single cell."
 [[files/feature_rep_cor_2015-10-12_4ae9e11a_corfeat.png|Feature correlation]]
 
-### Image analysis workflow for morphological feature extraction
-
 # Materials
 ## Reagents and Reagent Setup
 ### Cell Culture
@@ -148,8 +145,8 @@ In one experiment, we saw **illumination gradient effects** occur in the w3 (SYT
 Be consistent in the order images are acquired; it's possible that some channels bleach a bit when imaging other channels. We advise imaging from red to blue, so that the emission of one fluorophore doesn't excite a fluorophore with overlapping emission/excitation wavelengths before the image for that channel is captured.
 
 ## Morphological image feature extraction from microscopy data
-
-See [[this page|What-do-Cell-Painting-features-mean?]] for an explanation of Cell Painting features, as derived from CellProfiler.
+* See [[this page|What-do-Cell-Painting-features-mean?]] for an explanation of Cell Painting features, as derived from CellProfiler.
+* Current Cell Painting pipelines updated for recent versions of CellProfiler can be found here: https://github.com/broadinstitute/imaging-platform-pipelines/
 
 ## Normalize morphological features across plates
 ## Create per-well profiles
