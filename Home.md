@@ -47,6 +47,8 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 # Tips, tricks, and updates to the Cell Painting protocol
 ## Experimental design considerations
 ### Cell type
+Suspension cells: As mentioned by Spring Discovery at SLAS 2021: "Luckily most of these cells can be coaxed into being somewhat adherent under the right conditions. The process involves plating the cells in a serum-free media for 30-60 minutes before layering a high-serum concentration trigger media along with gentle centrifugation. That said, we acknowledge that this process is going to result in some bias in the final populations."
+
 ### Plate layout and selection of replicates and controls
 How many replicates? Using the TA-ORF pilot genetic perturbation experiment (Rohban et al.) data, Shantanu Singh found that performance drops marginally if we reduce from n=5 to n=4, but drops much more as we drop to n=3. Details:
 * Percentage of hits is calculated as n.set.sig.pos / n.set.sig.tot.
