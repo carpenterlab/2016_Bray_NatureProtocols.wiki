@@ -56,7 +56,13 @@ How many replicates? Using the TA-ORF pilot genetic perturbation experiment (Roh
 * The drop in percentage of hits going from n = 5 to n = 4 is 1 - 129.5/131 = ~1%, and from n = 5 to n = 3 is 1 - 111/131 = ~15%.
 * We therefore recommend 5 replicates for experiments where every sample is critical; 4 replicates for most large-scale experiments.
 
-Our current list of recommended control compounds is available [here](files/cell-painting-controls.pdf "Cell Painting controls").
+#### Carpenter lab control compounds
+An early list of recommended control compounds is available [here](files/cell-painting-controls.pdf "Cell Painting controls").
+
+#### JUMP control compounds
+The JUMP-Cell Painting Consortium developed standards and optimized processes to facilitate the worldwide community using Cell Painting. Settling on these standards allows scientists across institutions to align and compare their data. They have created the following compound sets:  
+* JUMP-Target: Lists and 384-well plate maps of 306 compounds and corresponding genetic perturbations, designed to assess connectivity in profiling assays. JUMP-Target is described here: https://github.com/jump-cellpainting/JUMP-Target 
+* JUMP-MOA: List and a 384-well plate map of 90 compounds in quadruplicate (corresponding to 47 mechanism-of-action classes), designed to assess designed to assess connectivity in profiling assays. JUMP-MOA is described here: https://github.com/jump-cellpainting/JUMP-MOA 
 
 ### Perturbations and/or timepoints
 The Carpenter lab tested 24 vs 48 hours incubation with compound in a very informal experiment years ago; evaluation was challenging due to the lack of ground truth for the compounds tested. We saw more compounds distinguishable from neg controls at the longer timepoint. I don't believe we ever tested even longer timepoints; our anxiety has been that at very long timepoints one would begin to see major nonspecific toxicity that would begin to make distinct compounds look similar, but we have no experimental evidence of this. I think it is worth testing longer timepoints.
