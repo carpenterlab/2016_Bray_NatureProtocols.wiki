@@ -7,9 +7,13 @@ See the [README](https://github.com/carpenterlab/2016_bray_natprot/blob/master/R
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
+  * [Changes in the official protocol to create v3-Cimini et al. in preparation](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-in-preparation)
+  * [Changes in the official protocol to create v2-Bray et al. 2016](#changes-in-the-official-protocol-to-create-v2-bray-et-al-2016)
 - [Experimental design considerations](#experimental-design-considerations)
   * [Cell type](#cell-type)
   * [Plate layout and selection of replicates and controls](#plate-layout-and-selection-of-replicates-and-controls)
+    + [Carpenter lab control compounds](#carpenter-lab-control-compounds)
+    + [JUMP control compounds](#jump-control-compounds)
   * [Perturbations and/or timepoints](#perturbations-and-or-timepoints)
   * [Alternate stains](#alternate-stains)
 - [Materials](#materials)
@@ -29,7 +33,6 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
     + [MitoTracker stain](#mitotracker-stain)
     + [Fixation time](#fixation-time)
     + [Storage time](#storage-time)
-    + [Changes in the official protocol to create v2](#changes-in-the-official-protocol-to-create-v2)
     + [Files useful for preparing stock solutions](#files-useful-for-preparing-stock-solutions)
   * [Automated image acquisition](#automated-image-acquisition)
     + [Microscope filter issues](#microscope-filter-issues)
@@ -42,10 +45,20 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Datasets and associated publications](#datasets-and-associated-publications)
   * [Publications not associated with a public dataset](#publications-not-associated-with-a-public-dataset)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a>, must be manually re-generated periodically using this link, does not auto-update</i></small>
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Updates to the Cell Painting protocol
+## Changes in the official protocol to create v3-Cimini et al. in preparation
 * The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](https://github.com/carpenterlab/2016_bray_natprot/raw/master/supplementary_files/CellPaintingProtocol_v3.docx) (2021_03_19)
+* (to be completed)
+
+## Changes in the official protocol to create v2-Bray et al. 2016
+The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version (v1) in three ways:
+
+1. The Nature Protocols version specifies that staining with WGA should be done after fixation. In Gustafsdottir 2013, staining with WGA was done before fixation, during the live cell staining step, which was chosen because it resolved distorted WGA signals seen when permeabilization step was too long, as often necessary when processing a large number of plates). The Nature Protocols switch to using WGA post-fixation was a result of our experiments where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly (40-fold, from 60 µg/mL to 1.5 μg/ml).
+1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
+1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
+
 
 # Experimental design considerations
 ## Cell type
@@ -130,15 +143,6 @@ According to Sigrun Gustafsdottir, the fixation needs to be at least 15 minutes,
 
 ### Storage time
 We suspect that after fixation, plates can be stored for a period prior to imaging (in HBSS at 4degC, wrapped in foil to protect from light, and be careful about bugs growing, especially if the plates are at room temp for a significant period during imaging). But we are not certain whether there is any information loss by waiting prior to imaging. Collaborators report images looking good after plates were stored for a month, but did not quantitatively test whether or not they're as good as when freshly made: we estimate a roughly 2-fold loss of intensity. We welcome input on this issue, whether qualitative experience or quantitative testing.
-
-
-
-### Changes in the official protocol to create v2
-The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version (v1) in three ways:
-
-1. The Nature Protocols version specifies that staining with WGA should be done after fixation. In Gustafsdottir 2013, staining with WGA was done before fixation, during the live cell staining step, which was chosen because it resolved distorted WGA signals seen when permeabilization step was too long, as often necessary when processing a large number of plates). The Nature Protocols switch to using WGA post-fixation was a result of our experiments where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly (40-fold, from 60 µg/mL to 1.5 μg/ml).
-1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
-1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
 
 ### Files useful for preparing stock solutions
 (For v2 of the protocol) These files are used at the Broad for preparing the stock solutions and calculating amounts to order for a given number of plates.
