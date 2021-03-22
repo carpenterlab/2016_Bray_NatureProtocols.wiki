@@ -141,7 +141,7 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
 
 ### Files useful for preparing stock solutions
-These files are used at the Broad for preparing the stock solutions and calculating amounts to order for a given number of plates.
+(For v2 of the protocol) These files are used at the Broad for preparing the stock solutions and calculating amounts to order for a given number of plates.
 [Supply Prep Calculations](files/Supply_Prep_Calculations_3.16.16.xlsx "Supply Prep Calculations"),
 [Stock Solution Prep](files/Stock_Solution_Prep_Revised_12.02.15.docx "Stock Solution Prep")
 
