@@ -6,12 +6,12 @@ See the [README](https://github.com/carpenterlab/2016_bray_natprot/blob/master/R
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
-- [Tips, tricks, and updates to the Cell Painting protocol](#tips--tricks--and-updates-to-the-cell-painting-protocol)
-  * [Experimental design considerations](#experimental-design-considerations)
-    + [Cell type](#cell-type)
-    + [Plate layout and selection of replicates and controls](#plate-layout-and-selection-of-replicates-and-controls)
-    + [Perturbations and/or timepoints](#perturbations-and-or-timepoints)
-    + [Alternate stains](#alternate-stains)
+- [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
+- [Experimental design considerations](#experimental-design-considerations)
+  * [Cell type](#cell-type)
+  * [Plate layout and selection of replicates and controls](#plate-layout-and-selection-of-replicates-and-controls)
+  * [Perturbations and/or timepoints](#perturbations-and-or-timepoints)
+  * [Alternate stains](#alternate-stains)
 - [Materials](#materials)
   * [Reagents and Reagent Setup](#reagents-and-reagent-setup)
     + [Cell Culture](#cell-culture)
@@ -44,30 +44,32 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a>, must be manually re-generated periodically using this link, does not auto-update</i></small>
 
-# Tips, tricks, and updates to the Cell Painting protocol
-## Experimental design considerations
-### Cell type
+# Updates to the Cell Painting protocol
+* The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](https://github.com/carpenterlab/2016_bray_natprot/raw/master/supplementary_files/CellPaintingProtocol_v3.docx) (2021_03_19)
+
+# Experimental design considerations
+## Cell type
 Suspension cells: As mentioned by Spring Discovery at SLAS 2021: "Luckily most of these cells can be coaxed into being somewhat adherent under the right conditions. The process involves plating the cells in a serum-free media for 30-60 minutes before layering a high-serum concentration trigger media along with gentle centrifugation. That said, we acknowledge that this process is going to result in some bias in the final populations."
 
-### Plate layout and selection of replicates and controls
+## Plate layout and selection of replicates and controls
 How many replicates? Using the TA-ORF pilot genetic perturbation experiment (Rohban et al.) data, Shantanu Singh found that performance drops marginally if we reduce from n=5 to n=4, but drops much more as we drop to n=3. Details:
 * Percentage of hits is calculated as n.set.sig.pos / n.set.sig.tot.
 * For n = 5, 4, 3 replicates, the percentage of hits is 131/264, 129.5/264, 111/264 respectively.
 * The drop in percentage of hits going from n = 5 to n = 4 is 1 - 129.5/131 = ~1%, and from n = 5 to n = 3 is 1 - 111/131 = ~15%.
 * We therefore recommend 5 replicates for experiments where every sample is critical; 4 replicates for most large-scale experiments.
 
-#### Carpenter lab control compounds
+### Carpenter lab control compounds
 An early list of recommended control compounds is available [here](files/cell-painting-controls.pdf "Cell Painting controls").
 
-#### JUMP control compounds
+### JUMP control compounds
 The JUMP-Cell Painting Consortium developed standards and optimized processes to facilitate the worldwide community using Cell Painting. Settling on these standards allows scientists across institutions to align and compare their data. They have created the following compound sets:  
 * JUMP-Target: Lists and 384-well plate maps of 306 compounds and corresponding genetic perturbations, designed to assess connectivity in profiling assays. JUMP-Target is described here: https://github.com/jump-cellpainting/JUMP-Target 
 * JUMP-MOA: List and a 384-well plate map of 90 compounds in quadruplicate (corresponding to 47 mechanism-of-action classes), designed to assess designed to assess connectivity in profiling assays. JUMP-MOA is described here: https://github.com/jump-cellpainting/JUMP-MOA 
 
-### Perturbations and/or timepoints
+## Perturbations and/or timepoints
 The Carpenter lab tested 24 vs 48 hours incubation with compound in a very informal experiment years ago; evaluation was challenging due to the lack of ground truth for the compounds tested. We saw more compounds distinguishable from neg controls at the longer timepoint. I don't believe we ever tested even longer timepoints; our anxiety has been that at very long timepoints one would begin to see major nonspecific toxicity that would begin to make distinct compounds look similar, but we have no experimental evidence of this. I think it is worth testing longer timepoints.
 
-### Alternate stains
+## Alternate stains
 The dyes chosen for Cell Painting were carefully selected to be inexpensive and compatible with each other in terms of wash steps and fluorescence response. All the stains that we ended up using worked beautifully in other wavelengths too, so if you are adapting the staining procedure switching the fluorophore should be pretty safe. Here are some notes on dyes we ended up avoiding in our creation of the original Cell Painting assay:
 * Celltrace - bound to too many structures in the cell
 * Lysotracker - staining was not compatible with the fixation step in our protocol.
@@ -162,8 +164,7 @@ Be consistent in the order images are acquired; it's possible that some channels
 
 # Cell Painting datasets and publications (please create a Github account add any that are missing!)
 ## Datasets and associated publications
-This [spreadsheet](https://docs.google.com/spreadsheets/d/1iNzLmISGxXmDlmZk_Edw5Pp4WBp3pUsmcp8iR7NUFv4/edit#gid=1180021327
-) lists publicly available Cell Painting datasets and related publications
+This [spreadsheet](https://docs.google.com/spreadsheets/d/1c7IPYwczXYQfRHIRQimyWq8Yyd6mw8vaXLbuMqXgt7Y) lists publicly available Cell Painting datasets and related publications
 ## Publications not associated with a public dataset
 - *Bray Nat Protocols:* Details the full protocol, with troubleshooting
 - *Caicedo best practices:* A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
