@@ -175,7 +175,7 @@ Be consistent in the order images are acquired; it's possible that some channels
 
 # Cell Painting datasets and publications (please create a Github account add any that are missing!)
 ## Datasets and associated publications
-This [spreadsheet](https://docs.google.com/spreadsheets/d/1c7IPYwczXYQfRHIRQimyWq8Yyd6mw8vaXLbuMqXgt7Y) lists publicly available Cell Painting datasets and related publications
+This [spreadsheet](https://docs.google.com/spreadsheets/d/1V06TNYbNOikv7u_Mfn04XKe2cylUm02ldJAl58LgYws/) lists publicly available Cell Painting datasets and related publications
 ## Publications not associated with a public dataset
 - *Bray Nat Protocols:* Details the full protocol, with troubleshooting
 - *Caicedo best practices:* A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
