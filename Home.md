@@ -167,7 +167,7 @@ Be consistent in the order images are acquired; it's possible that some channels
 
 ## Morphological image feature extraction from microscopy data
 * See [[this page|What-do-Cell-Painting-features-mean?]] for an explanation of Cell Painting features, as derived from CellProfiler.
-* Current Cell Painting pipelines updated for recent versions of CellProfiler can be found here: https://github.com/broadinstitute/imaging-platform-pipelines/
+* Current Cell Painting pipelines updated for recent versions of CellProfiler can be found here: https://github.com/broadinstitute/imaging-platform-pipelines/ (note the subfolder for JUMP_production pipelines, related to the [JUMP Cell Painting Consortium](https://jump-cellpainting.broadinstitute.org/)).
 
 ## Normalize morphological features across plates
 ## Create per-well profiles
