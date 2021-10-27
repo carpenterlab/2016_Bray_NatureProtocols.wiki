@@ -18,8 +18,6 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Alternate stains](#alternate-stains)
 - [Materials](#materials)
   * [Reagents and Reagent Setup](#reagents-and-reagent-setup)
-    + [Cell Culture](#cell-culture)
-    + [Fixation and staining](#fixation-and-staining)
   * [Scheduling](#scheduling)
   * [Equipment Setup](#equipment-setup)
     + [Microscope selection](#microscope-selection)
@@ -28,7 +26,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
     + [Computing system](#computing-system)
     + [Image data exploration software](#image-data-exploration-software)
 - [Procedure](#procedure)
-  * [Cell Culture](#cell-culture-1)
+  * [Cell Culture](#cell-culture)
   * [Staining and Fixation](#staining-and-fixation)
     + [MitoTracker stain](#mitotracker-stain)
     + [Fixation time](#fixation-time)
@@ -114,16 +112,6 @@ If you consider swapping out one of the regular Cell Painting stains:
 
 # Materials
 ## Reagents and Reagent Setup
-### Cell Culture
-At Broad, Xiaodong Lu suggested the following seeding densities based on his visual examination under a microscope.
-
-|      | 6h    | 24h   | 48h   |
-|------|-------|-------|-------|
-| A549 | 2,900 | 1,900 | 900   |
-| MCF7 | 1,900 | 1,200 | 600   |
-| U2OS | 2,900 | 1,900 | 1,000 |
-
-### Fixation and staining
 ## Scheduling
 This is the overall schedule for a batch of plates, giving plate washer protocol names at the Broad Institute: [Paint Schedule](files/Paint_Schedule_Revised_2.25.16.docx "Paint Schedule")
 
@@ -139,8 +127,19 @@ How much does it cost to store and process Cell Painting data? At the Broad in 2
 ### Image data exploration software
 
 # Procedure
-## Cell Culture
-## Staining and Fixation
+### Cell Culture
+At Broad, Xiaodong Lu suggested the following seeding densities based on his visual examination under a microscope.
+
+|      | 6h    | 24h   | 48h   |
+|------|-------|-------|-------|
+| A549 | 2,900 | 1,900 | 900   |
+| MCF7 | 1,900 | 1,200 | 600   |
+| U2OS | 2,900 | 1,900 | 1,000 |
+
+### Chemical addition
+Several laboratories report using assay-ready plates (ARPs) successfully for Cell Painting, where the compound is plated in the correct amount within the well of a dry plate, stored frozen until ready to use, and then medium with cells is added to the plate. Although we are not aware of a side by side comparison of data quality, no downsides have been reported. In particular, no local effects of the compound (e.g. in the original compound-spot location within the well) have been observed.
+
+### Fixation and staining
 
 ### MitoTracker stain 
 In step 15, the cells are fixated using PFA. There is no additional wash step and the MitoTracker remains on the cells. The MitoTracker is washed out with the PFA after fixing.  
