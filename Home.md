@@ -137,7 +137,7 @@ At Broad, Xiaodong Lu suggested the following seeding densities based on his vis
 | U2OS | 2,900 | 1,900 | 1,000 |
 
 ### Chemical addition
-Several laboratories report using assay-ready plates (ARPs) successfully for Cell Painting, where the compound is plated in the correct amount within the well of a dry plate, stored frozen until ready to use, and then medium with cells is added to the plate. Although we are not aware of a side by side comparison of data quality, no downsides have been reported. In particular, no local effects of the compound (e.g. in the original compound-spot location within the well) have been observed.
+Several laboratories report using assay-ready plates (ARPs) successfully for Cell Painting, where the compound is plated in the correct amount within the well of a dry plate, stored frozen until ready to use, and then medium with cells is added to the plate. Although we are not aware of a side by side comparison of data quality, no downsides have been reported. In particular, no local effects of the compound (e.g. in the original compound-spot location within the well) have been observed. In general, we have used 48 hour compound exposure with ARPs (as compared to the standard protocol with dispensed compounds: seed cells, wait 24 hours, then add compounds to wells and incubate 48 hours). 
 
 ### Fixation and staining
 
