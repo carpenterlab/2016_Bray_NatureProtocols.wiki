@@ -67,6 +67,8 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 
 # Experimental design considerations
 ## Cell type
+Neurons: Some tips when working with neurons from Matthew Tegtmeyer in the Ralda Nehme lab: “Geltrex has been very reliable for us, across several cell types. It’s from Thermo Fisher cat# A1413201. It’s used at 1:100 in any protein-rich basal media (usually DMEM/F12). (Another lab reported a strong green background when using Matrigel). In terms of the plates, we’ve used a few different ones with similar results. For experiments in 384-well or 96-well plates we use Perkin Elmer Cell Carrier Ultra plates (now know as PhenoPlate). https://www.perkinelmer.com/product/cellcarrier-384-ultra-lid-50x1b-6057300
+
 Suspension cells: As mentioned by Spring Discovery at SLAS 2021: "Luckily most of these cells can be coaxed into being somewhat adherent under the right conditions. The process involves plating the cells in a serum-free media for 30-60 minutes before layering a high-serum concentration trigger media along with gentle centrifugation. That said, we acknowledge that this process is going to result in some bias in the final populations."
 
 ## Plate layout and selection of replicates and controls
