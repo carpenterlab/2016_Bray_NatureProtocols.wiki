@@ -180,6 +180,9 @@ Be consistent in the order images are acquired; it's possible that some channels
 This [spreadsheet](https://docs.google.com/spreadsheets/d/1V06TNYbNOikv7u_Mfn04XKe2cylUm02ldJAl58LgYws/) lists publicly available Cell Painting datasets and related publications
 ## Publications not associated with a public dataset
 - *Bray Nat Protocols:* Details the full protocol, with troubleshooting
+- *Pahl A., Sievers S. (2019) The Cell Painting Assay as a Screening Tool for the Discovery of Bioactivities in New Chemical Matter. In: Ziegler S., Waldmann H. (eds) Systems Chemical Biology. Methods in Molecular Biology, vol 1888. Humana Press, New York, NY. 
+[Pahl-Sievers2019_Protocol_TheCellPaintingAssayAsAScreeni.pdf](https://github.com/carpenterlab/2016_bray_natprot/files/8180806/Pahl-Sievers2019_Protocol_TheCellPaintingAssayAsAScreeni.pdf)
+
 - *Caicedo best practices:* A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
 - *Caicedo applications review:* A review article describing successes and opportunities in image-based profiling 
 - *Poulsen lab paper:* https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)
