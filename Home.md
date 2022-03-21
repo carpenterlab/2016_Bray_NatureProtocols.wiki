@@ -82,7 +82,7 @@ How many replicates? Using the TA-ORF pilot genetic perturbation experiment (Roh
 An early list of recommended control compounds is available [here](files/cell-painting-controls.pdf "Cell Painting controls").
 
 ### JUMP control compounds
-The JUMP-Cell Painting Consortium developed standards and optimized processes to facilitate the worldwide community using Cell Painting. Settling on these standards allows scientists across institutions to align and compare their data. They have created the following compound sets (Side note: the company Specs has assembled these compounds for purchase; for info contact tamara.baptist@specs.net):  
+The JUMP-Cell Painting Consortium developed standards and optimized processes to facilitate the worldwide community using Cell Painting. Settling on these standards allows scientists across institutions to align and compare their data. They have created the following compound sets (Side note: the company Specs has assembled these compounds for purchase; for info contact tamara.baptist@specs.net and see the [https://www.specs.net/index.php?page=news&newsid=2022022314255218 Specs website]):  
 * JUMP-Target: Lists and 384-well plate maps of 306 compounds and corresponding genetic perturbations, designed to assess connectivity in profiling assays. JUMP-Target is described here: https://github.com/jump-cellpainting/JUMP-Target 
 * JUMP-MOA: List and a 384-well plate map of 90 compounds in quadruplicate (corresponding to 47 mechanism-of-action classes), designed to assess designed to assess connectivity in profiling assays. JUMP-MOA is described here: https://github.com/jump-cellpainting/JUMP-MOA 
 
