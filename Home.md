@@ -53,10 +53,12 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 1. No media removal before addition of MitoTracker to minimize the loss of cells
 1. Combining permeabilization and staining steps to make the process more automation friendly
 1. Reduction of Phalloidin 4-fold, from 5µl/ml (33nM) to 1.25µl/ml (8.25nM)
-1. Reduction of Concanavalin A 20-fold, from 100µg/ml to 5µg/ml  
 1. Reduction of Hoechst 5-fold, from 5µg/ml to 1µg/ml
-1. Increase Syto-14 2-fold, from 3µM to 6µM
 1. Overall reduction of staining volumes from 30µl/well to 20µl/well
+1. Increase Syto-14 2-fold, from 3µM to 6µM
+1. Reduction of Concanavalin A 20-fold, from 100µg/ml to 5µg/ml  
+
+* Note that changes 1-5 are also present in [version 2.5](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021); only changes 6 and 7 (changes in Syto and ConA concentrations) differ between v2.5 and v3. 
 
 ## Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021
 * The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-in-preparation). 
