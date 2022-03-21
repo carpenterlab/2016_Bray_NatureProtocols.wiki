@@ -8,6 +8,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. in preparation](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-in-preparation)
+  * [Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021)
   * [Changes in the official protocol to create v2-Bray et al. 2016](#changes-in-the-official-protocol-to-create-v2-bray-et-al-2016)
 - [Experimental design considerations](#experimental-design-considerations)
   * [Cell type](#cell-type)
@@ -55,6 +56,15 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 1. Reduction of Concanavalin A 20-fold, from 100µg/ml to 5µg/ml  
 1. Reduction of Hoechst 5-fold, from 5µg/ml to 1µg/ml
 1. Increase Syto-14 2-fold, from 3µM to 6µM
+1. Overall reduction of staining volumes from 30µl/well to 20µl/well
+
+## Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021
+* The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-in-preparation). 
+This version of the protocol contains most though not all the changes in v3; it was used to create the profiles in the CP-JUMP1 experiment ([Chandrasekaran et al 2021](https://www.biorxiv.org/content/10.1101/2022.01.05.475090v1.full)) as well as the CP-JUMP-Scope experiment (Jamali et al 2022, in prepration). This version differs from the previous [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) in these ways:
+1. No media removal before addition of MitoTracker to minimize the loss of cells
+1. Combining permeabilization and staining steps to make the process more automation friendly
+1. Reduction of Phalloidin 4-fold, from 5µl/ml (33nM) to 1.25µl/ml (8.25nM)
+1. Reduction of Hoechst 5-fold, from 5µg/ml to 1µg/ml
 1. Overall reduction of staining volumes from 30µl/well to 20µl/well
 
 ## Changes in the official protocol to create v2-Bray et al. 2016
