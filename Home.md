@@ -184,6 +184,7 @@ Be consistent in the order images are acquired; it's possible that some channels
 * Current Cell Painting pipelines updated for recent versions of CellProfiler can be found here: https://github.com/broadinstitute/imaging-platform-pipelines/ (note the subfolder for JUMP_production pipelines, related to the [JUMP Cell Painting Consortium](https://jump-cellpainting.broadinstitute.org/)).
 
 ## Normalize morphological features across plates
+* Rebecca Senft of the Cimini lab at Broad Institute wrote a [blog post](https://carpenter-singh-lab.broadinstitute.org/node/4312) about how to normalize Cell Painting data.
 ## Create per-well profiles
 ## Data analysis
 
