@@ -55,10 +55,11 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 1. Reduction of Phalloidin 4-fold, from 5µl/ml (33nM) to 1.25µl/ml (8.25nM)
 1. Reduction of Hoechst 5-fold, from 5µg/ml to 1µg/ml
 1. Overall reduction of staining volumes from 30µl/well to 20µl/well
+1. Our recommendation for MitoTracker staining concentration remains at 500nM, but previous versions of the protocol used instructions that unintentionally lead to a lower final concentration (375nM). The current protocol ensures a 500nM concentration after dilution.
 1. Increase Syto-14 2-fold, from 3µM to 6µM
 1. Reduction of Concanavalin A 20-fold, from 100µg/ml to 5µg/ml  
 
-* Note that changes 1-5 are also present in [version 2.5](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021); only changes 6 and 7 (changes in Syto and ConA concentrations) differ between v2.5 and v3. 
+* Note that changes 1-6 are also present in [version 2.5](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021); only changes 7 and 8 (changes in Syto and ConA concentrations) differ between v2.5 and v3. 
 
 ## Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021
 * The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-in-preparation). 
@@ -68,6 +69,7 @@ This version of the protocol contains most though not all the changes in v3; it 
 1. Reduction of Phalloidin 4-fold, from 5µl/ml (33nM) to 1.25µl/ml (8.25nM)
 1. Reduction of Hoechst 5-fold, from 5µg/ml to 1µg/ml
 1. Overall reduction of staining volumes from 30µl/well to 20µl/well
+1. Our recommendation for MitoTracker staining concentration remains at 500nM, but previous versions of the protocol used instructions that unintentionally lead to a lower final concentration (375nM). The current protocol ensures a 500nM concentration after dilution.
 
 ## Changes in the official protocol to create v2-Bray et al. 2016
 The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version (v1) in three ways:
